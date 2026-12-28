@@ -1,89 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1448" viewBox="0 0 1024 1448">
-<title>山西醋文化｜忠实原稿分区的黑白灰低保真线框</title>
-<desc>按原稿原有模块位置建立结构线框：顶部标题，左上产业发展，右上地域地图，左侧消费群体，中上未来趋势，中央原插画占位，左下消费结构与产量，右侧产业规模、品牌和市场消费。无卡片墙，不绘制替代插画。</desc>
-<defs><style>
-.bg{fill:#fff}.zone{fill:none;stroke:#777;stroke-width:1.6}.light{fill:#f2f2f2;stroke:#aaa;stroke-width:1}.line{fill:none;stroke:#aaa;stroke-width:1.2;stroke-dasharray:5 4}.rule{stroke:#777;stroke-width:1.4}.title{font:700 42px sans-serif;fill:#222}.sub{font:15px sans-serif;fill:#555}.head{font:700 19px sans-serif;fill:#333}.body{font:13px sans-serif;fill:#666}.tiny{font:11px sans-serif;fill:#777}.num{font:700 18px sans-serif;fill:#555}
-</style></defs>
-<rect class="bg" width="1024" height="1448"/>
-<!-- header -->
-<text class="title" x="42" y="74">山西醋文化</text>
-<text class="sub" x="575" y="52">传播视角下传统山西醋文化信息可视化设计</text>
-<text class="sub" x="575" y="82">SHANXI VINEGAR CULTURE</text>
-<path class="rule" d="M42 120H982"/>
-<text class="tiny" x="44" y="145">阅读顺序：①地域与产业背景　②文化、消费与产业信息　③品牌与市场表现</text>
-<!-- top left industry -->
-<text class="head" x="44" y="190">产业发展</text>
-<path class="line" d="M44 215H455 M44 245H438 M44 275H450 M44 305H420 M44 335H448"/>
-<!-- top right map -->
-<text class="head" x="535" y="190">分布占比 / 地域分布</text>
-<path class="zone" d="M535 210H982V365H535Z"/>
-<path class="line" d="M565 238L610 220 663 232 690 270 674 322 624 344 581 312Z"/>
-<circle cx="628" cy="280" r="5" fill="#888"/>
-<path class="line" d="M720 245H955 M720 275H955 M720 305H935 M720 335H945"/>
-<text class="tiny" x="720" y="230">地图定位与地域说明</text>
-<!-- consumer group left -->
-<text class="head" x="44" y="410">消费群体</text>
-<path class="zone" d="M44 430H300V670H44Z"/>
-<g fill="none" stroke="#999" stroke-width="1.5">
-<circle cx="92" cy="480" r="15"/><path d="M65 540Q92 492 119 540Z"/>
-<circle cx="92" cy="585" r="15"/><path d="M65 645Q92 597 119 645Z"/>
-</g>
-<path class="line" d="M140 466H280 M140 493H275 M140 520H280 M140 570H280 M140 597H275 M140 624H280"/>
-<text class="tiny" x="58" y="657">图标沿用原稿；无来源比例不保留</text>
-<!-- future trend top center -->
-<text class="head" x="340" y="410">未来趋势</text>
-<path class="line" d="M340 432H982"/>
-<g fill="#f3f3f3" stroke="#999" stroke-width="1">
-<rect x="340" y="452" width="145" height="58"/><rect x="500" y="452" width="145" height="58"/><rect x="660" y="452" width="145" height="58"/><rect x="820" y="452" width="162" height="58"/>
-</g>
-<g class="body" text-anchor="middle">
-<text x="412" y="486">规模扩容</text><text x="572" y="486">品牌高端化</text><text x="732" y="486">场景多元化</text><text x="901" y="486">品牌集中</text>
-</g>
-<!-- left lower consumption structure -->
-<text class="head" x="44" y="730">消费结构</text>
-<path class="zone" d="M44 750H285V960H44Z"/>
-<circle cx="120" cy="840" r="52" fill="none" stroke="#bbb" stroke-width="18"/>
-<circle cx="120" cy="840" r="52" fill="none" stroke="#888" stroke-width="18" stroke-dasharray="1 326" transform="rotate(-90 120 840)"/>
-<text class="tiny" x="120" y="844" text-anchor="middle">待核验</text>
-<path class="line" d="M190 805H265 M190 833H265 M190 861H265"/>
-<text class="tiny" x="58" y="936">无来源比例不进入正式环图</text>
-<!-- central illustration placeholder -->
-<text class="head" x="340" y="560">中央主题主视觉</text>
-<circle cx="535" cy="790" r="190" fill="#ededed" stroke="#777" stroke-width="2"/>
-<circle cx="535" cy="790" r="172" fill="none" stroke="#aaa" stroke-width="1.2" stroke-dasharray="5 5"/>
-<text class="num" x="535" y="780" text-anchor="middle">原稿彩色插画原位保留</text>
-<text class="body" x="535" y="808" text-anchor="middle">山峦 / 麦穗 / 醋碗 / 祥云 / 昆虫</text>
-<text class="tiny" x="535" y="836" text-anchor="middle">仅作占位，不重绘、不替换</text>
-<!-- right scale -->
-<text class="head" x="760" y="570">产业规模</text>
-<path class="zone" d="M760 590H982V770H760Z"/>
-<path class="line" d="M780 620H960 M780 655H960 M780 690H960 M780 725H960"/>
-<text class="tiny" x="780" y="750">原图波形指标待补变量与单位</text>
-<!-- left production -->
-<text class="head" x="44" y="1005">产量趋势</text>
-<path class="zone" d="M44 1025H285V1325H44Z"/>
-<path class="line" d="M68 1070V1265H258"/>
-<g fill="#ddd" stroke="#888" stroke-width="1">
-<rect x="88" y="1170" width="34" height="95"/><rect x="145" y="1140" width="34" height="125"/>
-</g>
-<text class="tiny" x="105" y="1155" text-anchor="middle">2023</text>
-<text class="tiny" x="162" y="1125" text-anchor="middle">2024</text>
-<text class="tiny" x="68" y="1295">仅呈现同范围独立数据；不连线</text>
-<!-- right brands -->
-<text class="head" x="760" y="820">市场品牌</text>
-<path class="zone" d="M760 840H982V1040H760Z"/>
-<g class="body">
-<text x="785" y="880">紫林</text><text x="785" y="920">宁化府</text><text x="785" y="960">东湖</text><text x="785" y="1000">水塔</text>
-</g>
-<path class="line" d="M850 874H955 M850 914H955 M850 954H955 M850 994H955"/>
-<text class="tiny" x="780" y="1024">名称名录，不表示份额或排名</text>
-<!-- right market consumption -->
-<text class="head" x="760" y="1090">市场消费</text>
-<path class="zone" d="M760 1110H982V1325H760Z"/>
-<path class="line" d="M785 1160H955 M785 1190H955 M785 1220H955 M785 1250H955"/>
-<text class="tiny" x="780" y="1295">仅保留有来源的线上指标</text>
-<!-- footer -->
-<path class="rule" d="M42 1360H982"/>
-<text class="tiny" x="44" y="1386">黑白灰结构稿：保留原稿模块相对位置与阅读层级；中央主视觉必须来自用户原始AI文件。</text>
-<text class="tiny" x="44" y="1408">不使用卡片墙；不新增工艺流程、企业/产业链/产品系列独立版块；数据均回溯02来源表。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600">
+  <title>山西醋文化信息可视化设计低保真线框</title>
+  <desc>黑白灰结构线框。展示主题标题、醋文化主视觉、地域定位、传统工艺、产业规模、品牌传播与来源脚注模块。仅为布局草图，不含真实数据和最终画风。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f4f4}.panel{fill:#fff;stroke:#555;stroke-width:2}
+      .sub{fill:#ededed;stroke:#777;stroke-width:1.5}
+      .line{stroke:#555;stroke-width:2;fill:none}
+      .dash{stroke:#888;stroke-width:1.5;stroke-dasharray:7 6;fill:none}
+      .h1{font:700 38px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#111}
+      .h2{font:700 24px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#222}
+      .txt{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#444}
+      .small{font:14px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#666}
+      .num{font:700 28px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#333}
+    </style>
+  </defs>
+  <rect class="bg" width="900" height="1600"/>
+  <rect class="panel" x="42" y="32" width="816" height="130" rx="8"/>
+  <text class="h1" x="450" y="88" text-anchor="middle">山西醋文化信息可视化设计</text>
+  <text class="txt" x="450" y="126" text-anchor="middle">传播视角下传统山西醋文化信息可视化设计</text>
+  <text class="small" x="450" y="148" text-anchor="middle">主题导语 / 统计范围提示 / 阅读入口</text>
+
+  <rect class="panel" x="42" y="185" width="816" height="270" rx="8"/>
+  <text class="h2" x="70" y="222">主题识别区｜醋文化主视觉</text>
+  <rect class="sub" x="300" y="245" width="300" height="175" rx="8"/>
+  <path class="line" d="M390 286 Q450 250 510 286 L525 375 Q450 414 375 375 Z"/>
+  <ellipse class="line" cx="450" cy="286" rx="60" ry="18"/>
+  <text class="txt" x="450" y="345" text-anchor="middle">醋坛 / 醋瓶</text>
+  <rect class="sub" x="70" y="270" width="190" height="115" rx="6"/>
+  <text class="txt" x="165" y="315" text-anchor="middle">主题导语</text>
+  <text class="small" x="165" y="345" text-anchor="middle">核心命题短句</text>
+  <rect class="sub" x="640" y="270" width="190" height="115" rx="6"/>
+  <text class="txt" x="735" y="315" text-anchor="middle">文化提示</text>
+  <text class="small" x="735" y="345" text-anchor="middle">地域 / 历史关键词</text>
+
+  <rect class="panel" x="42" y="480" width="816" height="235" rx="8"/>
+  <text class="h2" x="70" y="518">01｜地域定位：山西与清徐</text>
+  <rect class="sub" x="70" y="540" width="310" height="145" rx="6"/>
+  <path class="line" d="M200 555 L245 565 L265 600 L245 635 L220 672 L185 655 L160 620 L170 585 Z"/>
+  <circle cx="215" cy="612" r="7" fill="#444"/>
+  <text class="small" x="215" y="676" text-anchor="middle">山西省地图 / 清徐定位</text>
+  <rect class="sub" x="410" y="540" width="420" height="65" rx="6"/>
+  <text class="txt" x="620" y="580" text-anchor="middle">地理位置与产区说明</text>
+  <rect class="sub" x="410" y="620" width="200" height="65" rx="6"/>
+  <text class="num" x="510" y="660" text-anchor="middle">数值卡片 A</text>
+  <rect class="sub" x="630" y="620" width="200" height="65" rx="6"/>
+  <text class="num" x="730" y="660" text-anchor="middle">数值卡片 B</text>
+
+  <rect class="panel" x="42" y="740" width="816" height="235" rx="8"/>
+  <text class="h2" x="70" y="778">02｜传统工艺：五步酿制流程</text>
+  <g>
+    <rect class="sub" x="70" y="815" width="130" height="95" rx="6"/><text class="txt" x="135" y="855" text-anchor="middle">蒸料</text><text class="small" x="135" y="882" text-anchor="middle">步骤 1</text>
+    <rect class="sub" x="235" y="815" width="130" height="95" rx="6"/><text class="txt" x="300" y="855" text-anchor="middle">发酵</text><text class="small" x="300" y="882" text-anchor="middle">步骤 2</text>
+    <rect class="sub" x="400" y="815" width="130" height="95" rx="6"/><text class="txt" x="465" y="855" text-anchor="middle">熏醅</text><text class="small" x="465" y="882" text-anchor="middle">步骤 3</text>
+    <rect class="sub" x="565" y="815" width="130" height="95" rx="6"/><text class="txt" x="630" y="855" text-anchor="middle">淋醋</text><text class="small" x="630" y="882" text-anchor="middle">步骤 4</text>
+    <rect class="sub" x="730" y="815" width="100" height="95" rx="6"/><text class="txt" x="780" y="855" text-anchor="middle">陈酿</text><text class="small" x="780" y="882" text-anchor="middle">步骤 5</text>
+    <path class="line" d="M202 862 H230 M367 862 H395 M532 862 H560 M697 862 H725"/>
+  </g>
+  <text class="small" x="450" y="945" text-anchor="middle">流程次序以非遗档案与地方标准核验；不将单一生产线参数泛化</text>
+
+  <rect class="panel" x="42" y="1000" width="816" height="210" rx="8"/>
+  <text class="h2" x="70" y="1038">03｜产业规模与产业链</text>
+  <rect class="sub" x="70" y="1060" width="170" height="115" rx="6"/><text class="num" x="155" y="1115" text-anchor="middle">产量</text><text class="small" x="155" y="1148" text-anchor="middle">数值 / 单位 / 年份</text>
+  <rect class="sub" x="260" y="1060" width="170" height="115" rx="6"/><text class="num" x="345" y="1115" text-anchor="middle">企业</text><text class="small" x="345" y="1148" text-anchor="middle">统计对象限定</text>
+  <rect class="sub" x="450" y="1060" width="170" height="115" rx="6"/><text class="num" x="535" y="1115" text-anchor="middle">产业链</text><text class="small" x="535" y="1148" text-anchor="middle">产值口径限定</text>
+  <rect class="sub" x="640" y="1060" width="190" height="115" rx="6"/><text class="num" x="735" y="1115" text-anchor="middle">产品系列</text><text class="small" x="735" y="1148" text-anchor="middle">品种数近似说明</text>
+
+  <rect class="panel" x="42" y="1235" width="816" height="190" rx="8"/>
+  <text class="h2" x="70" y="1273">04｜品牌传播与市场信息</text>
+  <rect class="sub" x="70" y="1295" width="350" height="100" rx="6"/>
+  <path class="line" d="M100 1370 L170 1340 L235 1352 L300 1320 L385 1332"/>
+  <text class="small" x="245" y="1387" text-anchor="middle">线上销售 / 品牌指数（独立口径）</text>
+  <rect class="sub" x="450" y="1295" width="380" height="100" rx="6"/>
+  <text class="txt" x="640" y="1340" text-anchor="middle">品牌 / 市场解释性短评</text>
+  <text class="small" x="640" y="1370" text-anchor="middle">不将线上指标解释为全渠道消费</text>
+
+  <rect class="panel" x="42" y="1450" width="816" height="115" rx="8"/>
+  <text class="h2" x="70" y="1485">文化价值收束 / 来源与口径脚注</text>
+  <text class="small" x="70" y="1520">数据来源、年份、统计对象、产品口径、排除说明、作者署名</text>
+  <text class="small" x="830" y="1545" text-anchor="end">线框版本：v0.1｜黑白灰结构草图｜非最终画风</text>
 </svg>
