@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600" viewBox="0 0 900 1600">
+  <title>山西醋文化信息可视化设计低保真线框</title>
+  <desc>黑白灰结构线框。展示主题标题、醋文化主视觉、地域定位、传统工艺、产业规模、品牌传播与来源脚注模块。仅为布局草图，不含真实数据和最终画风。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f4f4}.panel{fill:#fff;stroke:#555;stroke-width:2}
+      .sub{fill:#ededed;stroke:#777;stroke-width:1.5}
+      .line{stroke:#555;stroke-width:2;fill:none}
+      .dash{stroke:#888;stroke-width:1.5;stroke-dasharray:7 6;fill:none}
+      .h1{font:700 38px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#111}
+      .h2{font:700 24px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#222}
+      .txt{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#444}
+      .small{font:14px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#666}
+      .num{font:700 28px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#333}
+    </style>
+  </defs>
+  <rect class="bg" width="900" height="1600"/>
+  <rect class="panel" x="42" y="32" width="816" height="130" rx="8"/>
+  <text class="h1" x="450" y="88" text-anchor="middle">山西醋文化信息可视化设计</text>
+  <text class="txt" x="450" y="126" text-anchor="middle">传播视角下传统山西醋文化信息可视化设计</text>
+  <text class="small" x="450" y="148" text-anchor="middle">主题导语 / 统计范围提示 / 阅读入口</text>
+
+  <rect class="panel" x="42" y="185" width="816" height="270" rx="8"/>
+  <text class="h2" x="70" y="222">主题识别区｜醋文化主视觉</text>
+  <rect class="sub" x="300" y="245" width="300" height="175" rx="8"/>
+  <path class="line" d="M390 286 Q450 250 510 286 L525 375 Q450 414 375 375 Z"/>
+  <ellipse class="line" cx="450" cy="286" rx="60" ry="18"/>
+  <text class="txt" x="450" y="345" text-anchor="middle">醋坛 / 醋瓶</text>
+  <rect class="sub" x="70" y="270" width="190" height="115" rx="6"/>
+  <text class="txt" x="165" y="315" text-anchor="middle">主题导语</text>
+  <text class="small" x="165" y="345" text-anchor="middle">核心命题短句</text>
+  <rect class="sub" x="640" y="270" width="190" height="115" rx="6"/>
+  <text class="txt" x="735" y="315" text-anchor="middle">文化提示</text>
+  <text class="small" x="735" y="345" text-anchor="middle">地域 / 历史关键词</text>
+
+  <rect class="panel" x="42" y="480" width="816" height="235" rx="8"/>
+  <text class="h2" x="70" y="518">01｜地域定位：山西与清徐</text>
+  <rect class="sub" x="70" y="540" width="310" height="145" rx="6"/>
+  <path class="line" d="M200 555 L245 565 L265 600 L245 635 L220 672 L185 655 L160 620 L170 585 Z"/>
+  <circle cx="215" cy="612" r="7" fill="#444"/>
+  <text class="small" x="215" y="676" text-anchor="middle">山西省地图 / 清徐定位</text>
+  <rect class="sub" x="410" y="540" width="420" height="65" rx="6"/>
+  <text class="txt" x="620" y="580" text-anchor="middle">地理位置与产区说明</text>
+  <rect class="sub" x="410" y="620" width="200" height="65" rx="6"/>
+  <text class="num" x="510" y="660" text-anchor="middle">数值卡片 A</text>
+  <rect class="sub" x="630" y="620" width="200" height="65" rx="6"/>
+  <text class="num" x="730" y="660" text-anchor="middle">数值卡片 B</text>
+
+  <rect class="panel" x="42" y="740" width="816" height="235" rx="8"/>
+  <text class="h2" x="70" y="778">02｜传统工艺：五步酿制流程</text>
+  <g>
+    <rect class="sub" x="70" y="815" width="130" height="95" rx="6"/><text class="txt" x="135" y="855" text-anchor="middle">蒸料</text><text class="small" x="135" y="882" text-anchor="middle">步骤 1</text>
+    <rect class="sub" x="235" y="815" width="130" height="95" rx="6"/><text class="txt" x="300" y="855" text-anchor="middle">发酵</text><text class="small" x="300" y="882" text-anchor="middle">步骤 2</text>
+    <rect class="sub" x="400" y="815" width="130" height="95" rx="6"/><text class="txt" x="465" y="855" text-anchor="middle">熏醅</text><text class="small" x="465" y="882" text-anchor="middle">步骤 3</text>
+    <rect class="sub" x="565" y="815" width="130" height="95" rx="6"/><text class="txt" x="630" y="855" text-anchor="middle">淋醋</text><text class="small" x="630" y="882" text-anchor="middle">步骤 4</text>
+    <rect class="sub" x="730" y="815" width="100" height="95" rx="6"/><text class="txt" x="780" y="855" text-anchor="middle">陈酿</text><text class="small" x="780" y="882" text-anchor="middle">步骤 5</text>
+    <path class="line" d="M202 862 H230 M367 862 H395 M532 862 H560 M697 862 H725"/>
+  </g>
+  <text class="small" x="450" y="945" text-anchor="middle">流程次序以非遗档案与地方标准核验；不将单一生产线参数泛化</text>
+
+  <rect class="panel" x="42" y="1000" width="816" height="210" rx="8"/>
+  <text class="h2" x="70" y="1038">03｜产业规模与产业链</text>
+  <rect class="sub" x="70" y="1060" width="170" height="115" rx="6"/><text class="num" x="155" y="1115" text-anchor="middle">产量</text><text class="small" x="155" y="1148" text-anchor="middle">数值 / 单位 / 年份</text>
+  <rect class="sub" x="260" y="1060" width="170" height="115" rx="6"/><text class="num" x="345" y="1115" text-anchor="middle">企业</text><text class="small" x="345" y="1148" text-anchor="middle">统计对象限定</text>
+  <rect class="sub" x="450" y="1060" width="170" height="115" rx="6"/><text class="num" x="535" y="1115" text-anchor="middle">产业链</text><text class="small" x="535" y="1148" text-anchor="middle">产值口径限定</text>
+  <rect class="sub" x="640" y="1060" width="190" height="115" rx="6"/><text class="num" x="735" y="1115" text-anchor="middle">产品系列</text><text class="small" x="735" y="1148" text-anchor="middle">品种数近似说明</text>
+
+  <rect class="panel" x="42" y="1235" width="816" height="190" rx="8"/>
+  <text class="h2" x="70" y="1273">04｜品牌传播与市场信息</text>
+  <rect class="sub" x="70" y="1295" width="350" height="100" rx="6"/>
+  <path class="line" d="M100 1370 L170 1340 L235 1352 L300 1320 L385 1332"/>
+  <text class="small" x="245" y="1387" text-anchor="middle">线上销售 / 品牌指数（独立口径）</text>
+  <rect class="sub" x="450" y="1295" width="380" height="100" rx="6"/>
+  <text class="txt" x="640" y="1340" text-anchor="middle">品牌 / 市场解释性短评</text>
+  <text class="small" x="640" y="1370" text-anchor="middle">不将线上指标解释为全渠道消费</text>
+
+  <rect class="panel" x="42" y="1450" width="816" height="115" rx="8"/>
+  <text class="h2" x="70" y="1485">文化价值收束 / 来源与口径脚注</text>
+  <text class="small" x="70" y="1520">数据来源、年份、统计对象、产品口径、排除说明、作者署名</text>
+  <text class="small" x="830" y="1545" text-anchor="end">线框版本：v0.1｜黑白灰结构草图｜非最终画风</text>
+</svg>
