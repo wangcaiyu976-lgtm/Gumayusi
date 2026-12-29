@@ -1,7 +1,7 @@
-dimension,left_observation_1_to_5,right_observation_1_to_5,evidence,reasonableness_note,reviewer,review_date,result
-abstract_simulated,,,,,,,
-useful_decorative,,,,,,,
-dense_sparse,,,,,,,
-multidimensional_unidimensional,,,,,,,
-innovative_generic,,,,,,,
-simple_redundant,,,,,,,
+双极维度,左极,右极,评分方向说明,位置评分（1-5）,画面证据,合理性判断,审阅人,审阅日期,结论
+抽象—模拟,抽象,模拟,1=明显偏抽象；3=两端平衡；5=明显偏模拟,,,,,,
+实用—修饰,实用,修饰,1=明显偏实用；3=两端平衡；5=明显偏修饰,,,,,,
+致密—稀疏,致密,稀疏,1=明显偏致密；3=两端平衡；5=明显偏稀疏,,,,,,
+多维—一维,多维,一维,1=明显偏多维；3=两端平衡；5=明显偏一维,,,,,,
+创新—通用,创新,通用,1=明显偏创新；3=两端平衡；5=明显偏通用,,,,,,
+简洁—冗余,简洁,冗余,1=明显偏简洁；3=两端平衡；5=明显偏冗余,,,,,,
